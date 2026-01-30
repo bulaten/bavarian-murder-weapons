@@ -29,19 +29,19 @@ const Navbar = () => {
         >
             <div className="container mx-auto px-4 md:px-8 flex justify-between items-center">
                 {/* CSS/SVG Recreated Logo (Scalable, No Background) */}
-                <Link to="/" className="flex items-stretch gap-2.5 group">
+                <Link to="/" className="flex items-stretch gap-2 group">
                     {/* German Flag Stripe (Slanted) */}
                     <div className="flex -skew-x-12">
-                        <div className="w-1.5 md:w-2 h-9 md:h-11 bg-black border-l border-white/20"></div>
-                        <div className="w-1.5 md:w-2 h-9 md:h-11 bg-[var(--color-bmw-red)]"></div>
-                        <div className="w-1.5 md:w-2 h-9 md:h-11 bg-[var(--color-bmw-gold)]"></div>
+                        <div className="w-1 md:w-1.5 h-7 md:h-9 bg-black border-l border-white/20"></div>
+                        <div className="w-1 md:w-1.5 h-7 md:h-9 bg-[var(--color-bmw-red)]"></div>
+                        <div className="w-1 md:w-1.5 h-7 md:h-9 bg-[var(--color-bmw-gold)]"></div>
                     </div>
 
                     {/* Text Stack */}
                     <div className="flex flex-col justify-center leading-[0.85]">
-                        <span className="text-white font-black text-lg md:text-xl tracking-tighter">BAVARIAN</span>
-                        <span className="text-white font-black text-lg md:text-xl tracking-tighter">MURDER</span>
-                        <span className="text-white font-black text-lg md:text-xl tracking-tighter">WEAPONS</span>
+                        <span className="text-white font-black text-sm md:text-base tracking-tighter">BAVARIAN</span>
+                        <span className="text-white font-black text-sm md:text-base tracking-tighter">MURDER</span>
+                        <span className="text-white font-black text-sm md:text-base tracking-tighter">WEAPONS</span>
                     </div>
                 </Link>
 
