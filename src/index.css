@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bmw-black: #000000;
+  --color-bmw-dark-gray: #1a1a1a;
+  --color-bmw-light-gray: #f2f2f2;
+  --color-bmw-blue: #0066b1;
+  /* Keeping blue for BMW accents (logo inside wheel etc) */
+  --color-bmw-dark-blue: #00325d;
+  --color-bmw-red: #cc0000;
+  /* German Flag Red */
+  --color-bmw-gold: #ffcc00;
+  /* German Flag Gold */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+:root {
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: var(--color-bmw-black);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-bmw-black);
+  color: var(--color-bmw-light-gray);
+  overflow-x: hidden;
+}
+
+/* Custom Utilities for Glassmorphism */
+.glass {
+  background: rgba(26, 26, 26, 0.85);
+  /* Darker for better contrast with gold */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 204, 0, 0.2);
+  /* Subtle Gold Border */
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bmw-dark-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-bmw-red);
+  /* Red thumb */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-bmw-gold);
+  /* Gold hover */
+}
